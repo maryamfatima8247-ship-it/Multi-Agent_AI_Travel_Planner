@@ -21,10 +21,10 @@ The system uses 4 AI agents that work together to plan a complete trip automatic
 - Streamlit
 - Tavily API
 - AviationStack API
-#### Example Prompt
+## Example Prompt
 Plan a complete 7 days europe trip including flights, hotels and sightseeing under 12 lakhs.
 
-### Project Workflow
+## Project Workflow
 - Flight Agent searches flights
 - Hotel Agent searches hotels
 - Itinerary Agent creates travel plan
